@@ -150,7 +150,7 @@
   }
   .menu-toggle:focus-visible{ outline: 2px solid var(--accent); outline-offset: 2px; }
 
-  @media (max-width: 760px){
+  @media (max-width: 1100px){
     .menu-toggle{ display: inline-flex; }
     .topbar-links{
       display: none;
@@ -347,6 +347,30 @@
     from{ opacity: 0; transform: translateY(10px); }
     to{ opacity: 1; transform: none; }
   }
+
+  .hero-grid{ display:grid; grid-template-columns: .95fr 1.05fr; gap:clamp(24px,5vw,58px); align-items:center; text-align:left; }
+  .hero-grid .mark{ margin:0 0 20px; }
+  .hero-grid .hero-actions{ justify-content:flex-start; }
+  .hero-grid h1{ font-size:clamp(30px,4.7vw,54px); text-wrap:balance; }
+  .hero-art{ margin:0; }
+  .hero-art img,.fountain-figure img{ display:block; width:100%; height:auto; border-radius:8px; }
+  .hero-art figcaption{ margin-top:8px; font-size:.85rem; color:var(--ink-soft); }
+  .brand-grid{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px; text-align:left; list-style:none; padding:0; margin:0; }
+  .brand-grid li{ border-top:1px solid var(--rule); padding-top:15px; }
+  .brand-grid strong{ display:block; margin-bottom:5px; font-family:'Cinzel',serif; }
+  .fountain-figure{ margin:16px 0; }
+  .scripture-link{ margin-top:16px; font-size:.9rem; }
+  @media(max-width:720px){ .hero-grid{grid-template-columns:1fr;} .brand-grid{grid-template-columns:1fr;gap:12px;} }
+
+  @media (max-width: 420px){
+    .topbar{ padding-inline: 12px; }
+    .topbar-inner{ gap: 8px; }
+    .topbar-brand span{ font-size: 11px; }
+    .topbar-brand{ gap: 5px; }
+    .menu-toggle{ padding: 7px 8px; }
+    .topbar-cta{ padding: 8px; font-size: 10px; }
+  }
+  [id]{ scroll-margin-top: calc(var(--nav-h) + 16px); }
 </style>
 
 <nav class="topbar">
@@ -396,6 +420,8 @@
 <div class="wrap">
 
   <header class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
     <svg class="mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
       <path d="M24 3 L28 9 H20 Z" fill="currentColor"/>
       <rect x="15" y="9" width="18" height="4" rx="1" fill="currentColor"/>
@@ -405,25 +431,41 @@
       <path d="M24 24 C21 27 21 31 24 34 C27 31 27 27 24 24 Z" fill="currentColor"/>
       <rect x="20" y="39" width="8" height="3" rx="1" fill="currentColor"/>
     </svg>
-    <p class="eyebrow">PathLight LLC</p>
-    <h1>Clarity. Alignment. Direction.</h1>
-    <p class="subhead">Biblical leadership formation and practical consulting for churches, nonprofit organizations, and the people who lead them — Southern Pines, North Carolina.</p>
+    <p class="eyebrow">Biblical leadership formation</p>
+    <h1>Take the next faithful step.</h1>
+    <p class="subhead">PathLight helps churches and leaders read Scripture in context and put it into practice at home, at church, and at work.</p>
     <div class="hero-actions">
-      <a class="cta-button" href="#rol">Explore Rightly Ordered Leadership &rarr;</a>
-      <a class="cta-button" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1Ywa3rlnAyj8ohy_hpIhqo0nLKjvyIB7xFlFZoJAjHWUgwjWbBQrRj7OjBOS2uxFEjlQ_Hoc3V" target="_blank" rel="noopener">Schedule a 30-minute consultation &rarr;</a>
+      <a class="cta-button" href="youth-course.html">Explore the youth curriculum &rarr;</a>
+      <a href="#about">Why I started PathLight</a>
     </div>
-    <hr class="rule" style="margin-top:32px;">
-    <p class="verse" style="margin-top:22px;">&ldquo;Your word is a lamp for my feet, a light on my path.&rdquo; <cite>— Psalm 119:105</cite></p>
+    <p class="scripture-link"><a href="https://bible.lockman.org/nasb1995/psalms/119">Psalm 119:105&ndash;112</a></p>
+      </div>
+      <figure class="hero-art">
+        <img src="images/narrow-way.webp" width="1440" height="810" alt="A traveler consults an open Bible on a narrow path toward a light, while crowds gather along a wide road lined with bright signs.">
+        <figcaption>The Narrow Way &middot; Matthew 7:13&ndash;14</figcaption>
+      </figure>
+    </div>
   </header>
+
+  <section class="alt" aria-labelledby="commitments">
+    <div class="section-inner">
+      <h2 id="commitments">Order. Humility. Wisdom.</h2>
+      <ul class="brand-grid">
+        <li><strong>Order</strong>What belongs first under Christ?</li>
+        <li><strong>Humility</strong>What truth or help do I need to receive?</li>
+        <li><strong>Wisdom</strong>What would faithfulness look like here?</li>
+      </ul>
+    </div>
+  </section>
 
   <section id="about">
     <div class="section-inner reveal">
-      <h2>About</h2>
-      <p class="lede">PathLight exists to bring clarity to organizations and the people leading them — untangling structure, sharpening decisions, and building the discipline that turns direction into results.</p>
-      <p>Eliot Rupe leads PathLight after two decades in Air Force Special Operations as a Pararescueman, retiring in 2026. He also serves as a teaching elder, work that often includes short-term biblical counseling for individuals, couples, and organizations.</p>
-      <p>Every engagement — consulting, leadership development, or nonprofit work — starts from the same conviction: Scripture governs how we understand leadership, responsibility, and service.</p>
-      <p>Eliot currently serves as COO of <a href="four-winds.html">Four Winds Professional Guild</a>, a nonprofit — bringing that same day-to-day operating experience into PathLight's nonprofit consulting work.</p>
-      <p class="verse" style="margin-top:18px;">&ldquo;Let your light shine before men in such a way that they may see your good works, and glorify your Father who is in heaven.&rdquo; <cite>— Matthew 5:16</cite></p>
+      <h2>Why I started PathLight</h2>
+      <p class="lede">In Pararescue, I worked alongside people who were very good at what they did. Over time, I saw how easy it was to pour ourselves into good work while putting off things that needed our attention.</p>
+      <p>That observation made me think differently about leadership. We talk a lot about getting better at what we do. We don’t always ask what should come first. Jesus’ picture of the two builders helps me here: both houses face the storm. What matters is whether we hear His words and act on them.</p>
+      <p>When responsibility shows up, someone will step forward. I started <em>The Rightly Ordered Leader</em> to ask what it looks like for that person to follow Christ in the responsibilities they already carry. PathLight is where I’m turning that work into something churches and leaders can use.</p>
+      <p><strong>Eliot Rupe</strong><br>Founder, PathLight LLC &middot; Southern Pines, North Carolina</p>
+      <p>I retired from Air Force Special Operations after two decades in Pararescue. I also serve as a teaching elder and as COO of <a href="four-winds.html">Four Winds Professional Guild</a>.</p>
     </div>
   </section>
 
@@ -455,11 +497,12 @@
       <p style="margin-top:10px;">Every leader is already being formed by something. Left alone, that something is usually the surrounding culture — absorbed by default, and mistaken for common sense by the time it is load-bearing. This framework grew out of years of watching that kind of disorder up close, and it starts from a different question: not what the culture assumes, but what Scripture actually requires.</p>
       <p style="margin-top:10px;">Rightly Ordered Leadership helps people consider how that calling reaches identity, relationships, family, church, and work. The Fountain below is a teaching aid for that calling, not a ladder of spiritual maturity.</p>
       <p class="fountain-name">The Fountain</p>
+      <figure class="fountain-figure"><img src="images/fountain-full-1100.jpg" loading="lazy" alt="A cross stands at the source of a fountain whose water flows through five basins, illustrating how life in Christ reaches our responsibilities."></figure>
       <p>Christ at the source, flowing out through identity, marriage and purity, family, church, and vocation — the same framework applied at every stage of life. To the student preparing for what's next. To the emerging leader stepping into real responsibility. To the one further along, handing off what they've built. Faithful singleness and differing family circumstances belong within this understanding of discipleship.</p>
       <p style="margin-top:18px;">Good feedback begins with an accurate account of what happened, then asks what Scripture actually requires — distinguishing a biblical command from an application or a local preference. A useful conversation includes honest questions and the willingness to reconsider.</p>
       <p class="verse" style="margin-top:24px;">&ldquo;Consider it all joy, my brethren, when you encounter various trials.&rdquo; <cite>— James 1:2</cite></p>
       <p style="margin-top:10px;">James 1:2–4 teaches that the testing of faith produces endurance. Following Christ can require patience, sacrifice, and obedience when life is difficult. We seek that faithfulness with prayer, wise care, and support from others, and training practices stay accountable to the people entrusted to us. A rightly ordered life is a hopeful one, always ready to give an answer for the hope that is in you (1 Peter 3:15).</p>
-      <p style="margin-top:18px;">Available as a talk, a two-week residential course, and an upcoming book — with individual formats introduced as each is ready.</p>
+      <p style="margin-top:18px;">The 15-week youth course is being piloted with a local church. An expanded 16-week edition is in development, as are the residential course and book.</p>
       <a class="cta-button" href="programs.html">See the framework and the programs it's building &rarr;</a>
     </div>
   </section>

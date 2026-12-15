@@ -141,7 +141,7 @@
   }
   .menu-toggle:focus-visible{ outline: 2px solid var(--accent); outline-offset: 2px; }
 
-  @media (max-width: 760px){
+  @media (max-width: 1100px){
     .menu-toggle{ display: inline-flex; }
     .topbar-links{
       display: none;
@@ -266,6 +266,15 @@
 
   @media (prefers-reduced-motion: no-preference){ .reveal{ animation: rise .7s ease both; } .reveal:nth-of-type(2){ animation-delay: .08s; } }
   @keyframes rise{ from{ opacity: 0; transform: translateY(10px); } to{ opacity: 1; transform: none; } }
+  @media (max-width: 420px){
+    .topbar{ padding-inline: 12px; }
+    .topbar-inner{ gap: 8px; }
+    .topbar-brand span{ font-size: 11px; }
+    .topbar-brand{ gap: 5px; }
+    .menu-toggle{ padding: 7px 8px; }
+    .topbar-cta{ padding: 8px; font-size: 10px; }
+  }
+  [id]{ scroll-margin-top: calc(var(--nav-h) + 16px); }
 </style>
 
 <nav class="topbar">
@@ -384,7 +393,7 @@
       <p style="margin-top:18px;">Built on the same framework as the flagship course — <a href="index.html#rol">the Fountain</a> — re-illustrated for high school life rather than borrowed from an adult or professional setting. Grounded in Scripture and submitted to careful interpretation, not proven by a market test: this is a first offering, built to run with a real group and revised as it’s used.</p>
 
       <p class="fountain-name" style="margin-top:22px;">Status</p>
-      <p style="margin-top:0;">Curriculum under revision for a supervised first pilot.</p>
+      <p style="margin-top:0;">The 15-week youth course is being piloted with a local church. An expanded 16-week edition is in development.</p>
 
       <a class="cta-button" href="youth-course.html">See the full course overview →</a>
       <a class="cta-button" href="mailto:eliot@pathlightinfo.com?subject=Youth%20curriculum%20inquiry" style="margin-left:12px;">Bring this to your ministry →</a>
@@ -405,7 +414,7 @@
 
       <p>Each day moves through Scripture, a teaching block, and an applied exercise, then closes with an after-action review — the same rhythm used to train people under real pressure, turned toward spiritual formation instead of a tactical skill. The arc runs the full Fountain: identity in Christ, then marriage and family, then church, community, and vocation.</p>
 
-      <p style="margin-top:18px;">Grounded in Scripture, not a market test — and, like every Rightly Ordered format, still a first offering. This design hasn’t yet been piloted with a group.</p>
+      <p style="margin-top:18px;">Grounded in Scripture, not a market test — and, like every Rightly Ordered format, still a first offering. This residential format is in development.</p>
 
       <p class="fountain-name" style="margin-top:22px;">Status</p>
       <p style="margin-top:0;">Residential course design in development for a first pilot.</p>
