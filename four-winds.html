@@ -141,7 +141,7 @@
   }
   .menu-toggle:focus-visible{ outline: 2px solid var(--accent); outline-offset: 2px; }
 
-  @media (max-width: 760px){
+  @media (max-width: 1100px){
     .menu-toggle{ display: inline-flex; }
     .topbar-links{
       display: none;
@@ -310,7 +310,17 @@
     frof{ opacity: 0; transform: translateY(10px); }
     to{ opacity: 1; transform: none; }
   }
+  @media (max-width: 420px){
+    .topbar{ padding-inline: 12px; }
+    .topbar-inner{ gap: 8px; }
+    .topbar-brand span{ font-size: 11px; }
+    .topbar-brand{ gap: 5px; }
+    .menu-toggle{ padding: 7px 8px; }
+    .topbar-cta{ padding: 8px; font-size: 10px; }
+  }
+  [id]{ scroll-margin-top: calc(var(--nav-h) + 16px); }
 </style>
+<link rel="stylesheet" href="layout.css">
 
 <nav class="topbar">
   <div class="topbar-inner">
@@ -375,8 +385,11 @@
   </header>
 
   <section id="about-4wpg">
-    <div class="section-inner reveal">
+    <div class="section-inner reveal split">
+      <div>
       <h2>Who They Are</h2>
+      </div>
+      <div class="section-copy">
       <p class="lede">Four Winds Professional Guild is a non-profit agency dedicated to sending medical experts &mdash; surgeons and other specialists &mdash; to the far reaches of the world, where the local church has the least access to essential care.</p>
       <p>Every deployment partners with a church already present in that region, training local believers in the knowledge, skills, and infrastructure to sustain the work long after the guild's team has gone home. The aim isn't only medical: an enduring, Christ-centered presence is how the guild carries out its ministry, for the glory of God.</p>
       <p class="fountain-name">Mission</p>
@@ -390,6 +403,7 @@
 
       <p class="fountain-name">Eliot's role</p>
       <p>Eliot serves as 4WPG's Chief Operating Officer, overseeing the day-to-day operations that get medical teams, equipment, and training into the field &mdash; the same operational discipline PathLight brings to its nonprofit consulting work. <a href="index.html#about">More on Eliot's background &rarr;</a></p>
+      </div>
     </div>
   </section>
 
