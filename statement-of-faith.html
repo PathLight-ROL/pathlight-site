@@ -321,12 +321,12 @@
       <span>PathLight</span>
     </a>
     <div class="topbar-links" id="topbar-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#practice">Our Approach</a>
+      <a href="youth-course.html">Curriculum</a>
       <a href="index.html#about">About</a>
-      <a href="index.html#services">Services</a>
-      <a href="index.html#rol">Rightly Ordered Leader</a>
-      <a href="programs.html">Programs</a>
       <a href="statement-of-faith.html">Statement of Faith</a>
-      <a href="four-winds.html">Four Winds Guild</a>
+      <a href="four-winds.html">Four Winds</a>
       <a href="index.html#contact">Contact</a>
     </div>
     <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="topbar-links" aria-label="Menu">Menu</button>
@@ -341,7 +341,7 @@
   function closeMenu(){ links.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
   function openMenu(){ links.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
   btn.addEventListener('click', function(){
-    if(btn.getAttribute('aria-expanded') === 'true'){ closeMenu(); } else { openMenu(); }
+    if(btn.getAttribute('aria-expanded') === 'true'){ closeMenu(); } else { openMenu(); links.querySelector('a').focus(); }
   });
   links.addEventListener('click', function(e){ if(e.target.tagName === 'A'){ closeMenu(); } });
   document.addEventListener('keydown', function(e){

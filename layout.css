@@ -50,3 +50,22 @@
   .topbar-brand span { display: none; }
   .cta-button { white-space: normal; max-width: 100%; }
 }
+
+/* Reading and navigation across the church review pages. */
+.hero-copy a:not(.cta-button), .jump-links a { color: var(--ink); text-underline-offset: .2em; }
+.section-inner .foundation { max-width: 72ch; margin-bottom: 28px; }
+#commitments, #practice h2, #youth h2, #questions h2 {
+  font-size: clamp(22px, 2.1vw, 30px);
+  line-height: 1.35;
+  letter-spacing: .035em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+#practice .fountain-name, #youth .fountain-name { margin-top: 0; color: var(--ink-soft); }
+#practice .section-copy p, #questions p { margin-bottom: 18px; }
+#questions h3 { font-size: 18px; line-height: 1.45; margin: 0 0 8px; }
+a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+.cta-button { max-width: 100%; white-space: normal; }
+@media (max-width: 720px) {
+  .section-copy .cta-button + .cta-button { margin-left: 0 !important; }
+}

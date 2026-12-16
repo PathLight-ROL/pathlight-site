@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PathLight | Biblical Leadership and Consulting</title>
-<meta name="description" content="Biblical leadership formation and practical consulting for churches, nonprofit organizations, and leaders. Explore Rightly Ordered Leadership and start a conversation.">
+<title>PathLight | Biblical Discipleship and Leadership</title>
+<meta name="description" content="PathLight helps churches and leaders read Scripture in context and put it into practice. Explore our youth discipleship curriculum and teaching approach.">
 <link rel="canonical" href="https://pathlightinfo.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pathlightinfo.com/">
-<meta property="og:title" content="PathLight | Biblical Leadership and Consulting">
-<meta property="og:description" content="Biblical leadership formation and practical consulting for churches, nonprofit organizations, and leaders. Explore Rightly Ordered Leadership and start a conversation.">
+<meta property="og:title" content="PathLight | Biblical Discipleship and Leadership">
+<meta property="og:description" content="PathLight helps churches and leaders read Scripture in context and put it into practice. Explore our youth discipleship curriculum and teaching approach.">
 </head>
 <body>
 <style>
@@ -371,6 +371,11 @@
     .topbar-cta{ padding: 8px; font-size: 10px; }
   }
   [id]{ scroll-margin-top: calc(var(--nav-h) + 16px); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--ink); outline-offset: 4px; }
+  .brand-grid li { display: flex; flex-direction: column; gap: 12px; line-height: 1.55; }
+  .brand-grid li strong { margin: 0; }
+  .brand-grid li small { margin-top: auto; color: var(--ink-soft); font-size: 15px; }
+  .study-link { margin-top: 28px; }
 </style>
 <link rel="stylesheet" href="layout.css">
 
@@ -389,13 +394,13 @@
       <span>PathLight</span>
     </a>
     <div class="topbar-links" id="topbar-links">
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#rol">Rightly Ordered Leader</a>
-      <a href="programs.html">Programs</a>
+      <a href="index.html">Home</a>
+      <a href="index.html#practice">Our Approach</a>
+      <a href="youth-course.html">Curriculum</a>
+      <a href="index.html#about">About</a>
       <a href="statement-of-faith.html">Statement of Faith</a>
-      <a href="four-winds.html">Four Winds Guild</a>
-      <a href="#contact">Contact</a>
+      <a href="four-winds.html">Four Winds</a>
+      <a href="index.html#contact">Contact</a>
     </div>
     <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="topbar-links" aria-label="Menu">Menu</button>
     <a class="topbar-cta" href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ1Ywa3rlnAyj8ohy_hpIhqo0nLKjvyIB7xFlFZoJAjHWUgwjWbBQrRj7OjBOS2uxFEjlQ_Hoc3V" target="_blank" rel="noopener">Schedule a call</a>
@@ -409,7 +414,7 @@
   function closeMenu(){ links.classList.remove('open'); btn.setAttribute('aria-expanded','false'); }
   function openMenu(){ links.classList.add('open'); btn.setAttribute('aria-expanded','true'); }
   btn.addEventListener('click', function(){
-    if(btn.getAttribute('aria-expanded') === 'true'){ closeMenu(); } else { openMenu(); }
+    if(btn.getAttribute('aria-expanded') === 'true'){ closeMenu(); } else { openMenu(); links.querySelector('a').focus(); }
   });
   links.addEventListener('click', function(e){ if(e.target.tagName === 'A'){ closeMenu(); } });
   document.addEventListener('keydown', function(e){
@@ -436,14 +441,14 @@
     <h1>Take the next faithful step.</h1>
     <p class="subhead">PathLight helps churches and leaders read Scripture in context and put it into practice at home, at church, and at work.</p>
     <div class="hero-actions">
-      <a class="cta-button" href="youth-course.html">Explore the youth curriculum &rarr;</a>
-      <a href="#about">Why I started PathLight</a>
+      <a class="cta-button" href="youth-course.html">Explore the discipleship curriculum &rarr;</a>
+      <a href="#practice">Try a discussion</a>
     </div>
     <p class="scripture-link"><a href="https://bible.lockman.org/nasb1995/psalms/119">Psalm 119:105&ndash;112</a></p>
       </div>
       <figure class="hero-art">
-        <img src="images/narrow-way.webp" width="1440" height="810" alt="A traveler consults an open Bible on a narrow path toward a light, while crowds gather along a wide road lined with bright signs.">
-        <figcaption>The Narrow Way &middot; Matthew 7:13&ndash;14</figcaption>
+        <img src="images/narrow-way.webp" width="1672" height="941" alt="A traveler reads an open Bible as light falls on the next few steps of a narrow path, while crowds gather along a wide road lined with bright signs.">
+        <figcaption>The Narrow Way · Matthew 7:13–14 · Psalm 119:105</figcaption>
       </figure>
     </div>
   </header>
@@ -451,11 +456,37 @@
   <section class="alt" aria-labelledby="commitments">
     <div class="section-inner">
       <h2 id="commitments">Order. Humility. Wisdom.</h2>
+      <p class="lede foundation">Jesus Christ died for sinners and rose again. God saves us by grace through faith. As we follow Christ, these three questions help us examine our decisions in light of His Word.</p>
       <ul class="brand-grid">
-        <li><strong>Order</strong>What belongs first under Christ?</li>
-        <li><strong>Humility</strong>What truth or help do I need to receive?</li>
-        <li><strong>Wisdom</strong>What would faithfulness look like here?</li>
+        <li><strong>Order</strong><span>Seek God’s kingdom first and let what Jesus says govern how you live.</span><em>What’s taking first place in my decisions right now?</em><small>Matthew 6:33</small></li>
+        <li><strong>Humility</strong><span>Walk humbly with God and put the good of others ahead of your own preferences.</span><em>Whose good am I overlooking because I want my own way?</em><small>Micah 6:8</small></li>
+        <li><strong>Wisdom</strong><span>Put what God teaches into practice in the decisions in front of you.</span><em>What is the next faithful step here?</em><small>James 3:13–18</small></li>
       </ul>
+      <p class="study-link"><a href="order-humility-wisdom.html">Read the passages behind Order, Humility, and Wisdom →</a></p>
+    </div>
+  </section>
+
+  <section id="practice">
+    <div class="section-inner split">
+      <div><p class="fountain-name">Try a discussion</p><h2>Whose idea was it?</h2></div>
+      <div class="section-copy">
+        <p class="lede">A friend suggests a way to welcome a new student. Later, you repeat the idea to the group. Everyone gives you the credit. What do you say?</p>
+        <p><b>Look Up.</b> Read <a href="https://www.biblegateway.com/passage/?search=James+3%3A13-18&amp;version=NASB1995">James 3:13–18</a>. James asks who is wise. He points to how we live. What does he say envy produces? How would you recognize wisdom from above?</p>
+        <p><b>Look In.</b> What makes it hard to tell the group whose idea it was?</p>
+        <p><b>Look Out.</b> Try saying it aloud. “That was Jordan’s idea. Jordan, would you tell us what you had in mind?” What else could you say that would be honest and give your friend credit?</p>
+        <p>James describes the gentleness of wisdom. The words you choose are one way to practice it.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="youth">
+    <div class="section-inner split">
+      <div><p class="fountain-name">High school discipleship</p><h2>Learning to follow Christ together</h2></div>
+      <div class="section-copy">
+        <p class="lede">Rightly Ordered for Disciples is a 16-week curriculum in development for grades 8–12. A local church is piloting the original 15-week course.</p>
+        <p>Teachers and young people participate together. As older participants mature, adult leaders can guide them in preparing a question or leading part of a discussion under supervision.</p>
+        <a class="cta-button" href="youth-course.html">Explore the proposed 16 weeks →</a>
+      </div>
     </div>
   </section>
 
@@ -474,44 +505,18 @@
     </div>
   </section>
 
-  <section class="alt" id="services">
-    <div class="section-inner reveal">
-      <h2>Services</h2>
-      <div class="services">
-        <div class="service">
-          <h3>Biblical Consulting</h3>
-          <p>Examine a leadership question through Scripture, careful interpretation, and practical judgment — distinguishing a biblical command from an application or a preference, and identifying a faithful response in your setting.</p>
-        </div>
-        <div class="service">
-          <h3>Leadership Development</h3>
-          <p>Bring biblical teaching into the responsibilities leaders already carry, through explanation, guided practice, and feedback, with a clear next step for continuing the work.</p>
-        </div>
-        <div class="service">
-          <h3>Nonprofit Consulting</h3>
-          <p>Clarify responsibilities and improve how people work together — roles, decision-making, meeting practices, and accountability, scoped around your organization's needs.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <section id="rol">
     <div class="section-inner reveal split">
       <div>
       <h2>The Rightly Ordered Leader</h2>
       </div>
       <div class="section-copy">
-      <p class="lede">PathLight's flagship framework for leadership formation, grounded entirely in Scripture — one life, rightly ordered.</p>
-      <p>Following Christ begins with the gospel. Jesus Christ died for sinners and rose from the dead. God saves by grace through faith, calling us to repentance and a life under Christ's lordship. That life is received as a gift, and following Him can be costly.</p>
-      <p style="margin-top:10px;">Every leader is already being formed by something. Left alone, that something is usually the surrounding culture — absorbed by default, and mistaken for common sense by the time it is load-bearing. This framework grew out of years of watching that kind of disorder up close, and it starts from a different question: not what the culture assumes, but what Scripture actually requires.</p>
-      <p style="margin-top:10px;">Rightly Ordered Leadership helps people consider how that calling reaches identity, relationships, family, church, and work. The Fountain below is a teaching aid for that calling, not a ladder of spiritual maturity.</p>
-      <p class="fountain-name">The Fountain</p>
+      <p class="lede">How does following Christ shape the way we care for a family, lead a team, or serve a church?</p>
+      <p>Scripture governs what we teach. We ask what the passage says, what it meant to its first readers, and how it applies today. We distinguish a biblical command from a wise way to carry it out and from a personal preference.</p>
       <figure class="fountain-figure"><img src="images/fountain-full-1100.jpg" loading="lazy" alt="A cross stands at the source of a fountain whose water flows through five basins, illustrating how life in Christ reaches our responsibilities."></figure>
-      <p>Christ at the source, flowing out through identity, marriage and purity, family, church, and vocation — the same framework applied at every stage of life. To the student preparing for what's next. To the emerging leader stepping into real responsibility. To the one further along, handing off what they've built. Faithful singleness and differing family circumstances belong within this understanding of discipleship.</p>
-      <p style="margin-top:18px;">Good feedback begins with an accurate account of what happened, then asks what Scripture actually requires — distinguishing a biblical command from an application or a local preference. A useful conversation includes honest questions and the willingness to reconsider.</p>
-      <p class="verse" style="margin-top:24px;">&ldquo;Consider it all joy, my brethren, when you encounter various trials.&rdquo; <cite>— James 1:2</cite></p>
-      <p style="margin-top:10px;">James 1:2–4 teaches that the testing of faith produces endurance. Following Christ can require patience, sacrifice, and obedience when life is difficult. We seek that faithfulness with prayer, wise care, and support from others, and training practices stay accountable to the people entrusted to us. A rightly ordered life is a hopeful one, always ready to give an answer for the hope that is in you (1 Peter 3:15).</p>
-      <p style="margin-top:18px;">The 15-week youth course is being piloted with a local church. An expanded 16-week edition is in development, as are the residential course and book.</p>
-      <a class="cta-button" href="programs.html">See the framework and the programs it's building &rarr;</a>
+      <p>The Fountain illustrates how our life in Christ reaches our relationships, family, church, and work. Responsibilities differ across seasons of life, including faithful singleness. Like every teaching aid we use, this picture must be tested against Scripture.</p>
+      <p>The Rightly Ordered Leader book is in development.</p>
+      <a class="cta-button" href="programs.html">Explore the curriculum and book →</a>
       </div>
     </div>
   </section>
